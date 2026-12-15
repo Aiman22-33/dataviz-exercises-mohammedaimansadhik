@@ -10,7 +10,7 @@ An analysis of **114,000 Spotify tracks** across **114 genres**, exploring how a
 
 ## Live Dashboard
 
-**[spotify-data-viz.streamlit.app](https://janavijk-spotify-data-viz.streamlit.app)** — Interactive dashboard deployed on Streamlit Community Cloud
+**[spotify-data-viz.streamlit.app](https://mohammedaimansadhik-spotify-data-viz.streamlit.app)** — Interactive dashboard deployed on Streamlit Community Cloud
 
 ## Dataset
 
@@ -78,7 +78,7 @@ An analysis of **114,000 Spotify tracks** across **114 genres**, exploring how a
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/janavijk/spotify-data-viz.git
+git clone https://github.com/mohammedaimansadhik
 cd spotify-data-viz
 ```
 
